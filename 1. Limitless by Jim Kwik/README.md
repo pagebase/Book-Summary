@@ -36,6 +36,18 @@ Conscious awareness is the first part to solving a problem.
 that amount of time. When your alarm goes off, bookmark this book and close it. Then write
 down what you learned within that 25-minute period.
 
-1. Use `F.A.S.T.E.R` method
+> # Kwik start
+> As you are reading this book, when your mind inevitably wanders into something else—and
+that something else is important but not urgent—don’t try to not think of it. What you resist
+persists. Instead, keep a notebook close by to capture that thought or idea by writing it down.
+You can thus release it temporarily, to be addressed after the task at hand is complete.
 
-    - `F`orget: The key to laser focus is to remove or forget that which distracts you.
+1. Use Pomodoro technique
+
+2. Use `F.A.S.T.E.R` method
+
+    - `F`orget: The three keys to laser focus is to remove or forget that which distracts you.
+      - What you already know.
+      - Forget what's not urgent or important.
+      - Forget your limitation.
+    - `A`ct
