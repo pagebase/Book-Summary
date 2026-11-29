@@ -50,4 +50,9 @@ You can thus release it temporarily, to be addressed after the task at hand is c
       - What you already know.
       - Forget what's not urgent or important.
       - Forget your limitation.
-    - `A`ct
+    - `A`ct: Learning must be active not passive.
+      - Take notes.
+      - Highlight key ideas.
+      - One sentence summary
+      - Active recall
+      - Draw diagram
