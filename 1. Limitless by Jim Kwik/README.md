@@ -56,3 +56,11 @@ You can thus release it temporarily, to be addressed after the task at hand is c
       - One sentence summary
       - Active recall
       - Draw diagram
+     
+    - `S`tate:
+      - Change your physical movement and posture (sit or stand as if you are energized and excited).
+      - Adjust the depth of your breathing.
+      - Drink Water
+      - Focus on how you will benefit from the material and how you will apply your new knowledge.
+     
+    - 
