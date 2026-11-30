@@ -66,3 +66,9 @@ You can thus release it temporarily, to be addressed after the task at hand is c
     - `T`each: Educate others whatever you learned
 
     - `E`nter: Enter your important stuff in Calendar such as reading time, phoneless time etc.
+    - `R`eview: One of the best ways to reduce the effects of the forgetting curve is to
+actively recall what you learned with spaced repetition. You are better able
+to retain information by reviewing in multiple spread-out sessions.
+
+
+
