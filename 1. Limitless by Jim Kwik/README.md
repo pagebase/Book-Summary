@@ -63,4 +63,6 @@ You can thus release it temporarily, to be addressed after the task at hand is c
       - Drink Water
       - Focus on how you will benefit from the material and how you will apply your new knowledge.
      
-    - 
+    - `T`each: Educate others whatever you learned
+
+    - `E`nter: Enter your important stuff in Calendar such as reading time, phoneless time etc.
