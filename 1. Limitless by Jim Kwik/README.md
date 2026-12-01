@@ -70,5 +70,8 @@ You can thus release it temporarily, to be addressed after the task at hand is c
 actively recall what you learned with spaced repetition. You are better able
 to retain information by reviewing in multiple spread-out sessions.
 
+3. Ask questions to yourself
 
-
+    - How can I use this?
+    - Why must I use this?
+    - When will I use this?
