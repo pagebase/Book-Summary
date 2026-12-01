@@ -75,3 +75,10 @@ to retain information by reviewing in multiple spread-out sessions.
     - How can I use this?
     - Why must I use this?
     - When will I use this?
+
+> # Kwik start
+> These are your three magic questions: How can I use this? Why must I use this? When will I
+use this? They will help you integrate the knowledge from this book into your head, heart, and
+hands. Ingrain them. Write these questions down where you can see them—on your desk or in
+your phone.
+
