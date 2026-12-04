@@ -82,3 +82,8 @@ use this? They will help you integrate the knowledge from this book into your he
 hands. Ingrain them. Write these questions down where you can see them—on your desk or in
 your phone.
 
+4. Replace negative self talk with positive. For example- "I
+always screw up this sort of thing." to "“Just because I haven’t
+always been good at this in the past doesn’t mean that I can’t be great at it
+now. Keep your opinions to yourself"
+
