@@ -90,5 +90,6 @@ now. Keep your opinions to yourself"
 5. Create new belief by naming your thought with persona. For example- When you say "I'm bad at study" replace 'I' with person such as cartoon character, for example- "Here we go Negative Shinchan came in". This way you distinguish yourself from accepting it. Roll your eyes when it
 pops into your head.
 
-
-
+6. Employee `S.M.A.R.T` goals:
+    - `S`pecific: Your goal should be specific. Don't say you want to be rich, say you want to make a certain amount
+    - `M`easurement:  
