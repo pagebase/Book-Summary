@@ -99,3 +99,5 @@ pops into your head.
 > # Kwik start
 > Take 60 seconds and, stream of consciousness, wrote down some "I'm" statements.
 
+7. Before doing anything just ask yourself *why*?
+8. Find the reason. For example- I want to learn German so that I can get job in Germany.
