@@ -95,3 +95,7 @@ pops into your head.
     - **`M`easurable:** Getting fit isn't measurable, running six-minutes mile is.
     - **`R`ealistic:** Your goal should challenge you.
     - **`T`ime based:** Put a deadline to your goal.
+
+> # Kwik start
+> Take 60 seconds and, stream of consciousness, wrote down some "I'm" statements.
+
