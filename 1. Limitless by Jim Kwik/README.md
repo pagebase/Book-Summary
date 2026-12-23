@@ -91,5 +91,7 @@ now. Keep your opinions to yourself"
 pops into your head.
 
 6. Employee `S.M.A.R.T` goals:
-    - `S`pecific: Your goal should be specific. Don't say you want to be rich, say you want to make a certain amount
-    - `M`easurement:  
+    - **`S`pecific:** Your goal should be specific. Don't say you want to be rich, say you want to make a certain amount
+    - **`M`easurable:** Getting fit isn't measurable, running six-minutes mile is.
+    - **`R`ealistic:** Your goal should challenge you.
+    - **`T`ime based:** Put a deadline to your goal.
