@@ -117,3 +117,8 @@ pops into your head.
 12. Keep positive peer group
 13. Always learn something new to create more neurons
 14. Manage stress
+
+> # Kwik start
+> What is your favorite thing to do to cope with stress? When was the last time you did it?
+
+
