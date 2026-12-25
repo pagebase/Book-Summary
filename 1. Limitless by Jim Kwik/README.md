@@ -116,3 +116,4 @@ pops into your head.
 11. [Exercise the body](https://youtu.be/FUX9sj9tPa8?si=IQ3gHkeX4Vwu0dQo)
 12. Keep positive peer group
 13. Always learn something new to create more neurons
+14. Manage stress
