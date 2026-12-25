@@ -101,3 +101,4 @@ pops into your head.
 
 7. Before doing anything just ask yourself *why*?
 8. Find the reason. For example- I want to learn German so that I can get job in Germany.
+9. If your are not feeling motivate then scare yourself by saying disadvantages of things you been avoiding. For example- if I didn't finished this book in a week then I will be loser.
