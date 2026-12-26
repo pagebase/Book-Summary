@@ -123,3 +123,4 @@ pops into your head.
 
 15. Meditate
 16. Get quality sleep
+17. Stop procrastination by doing any work for 2 minutes and gradually increase. Do the new habit daily at the same time for automacity.
