@@ -122,3 +122,4 @@ pops into your head.
 > What is your favorite thing to do to cope with stress? When was the last time you did it?
 
 15. Meditate
+16. Get quality sleep
