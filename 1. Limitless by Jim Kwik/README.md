@@ -121,7 +121,7 @@ pops into your head.
 > # Kwik start
 > What is your favorite thing to do to cope with stress? When was the last time you did it?
 
-15. Meditate
+15. [Meditate](https://youtu.be/wMOjveMO5Go?si=8zaJGf3gZcpnSQUV)
 16. Get quality sleep
 17. Stop procrastination by doing any work for 2 minutes and gradually increase. Do the new habit daily at the same time for automacity.
 
