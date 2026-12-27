@@ -124,3 +124,10 @@ pops into your head.
 15. Meditate
 16. Get quality sleep
 17. Stop procrastination by doing any work for 2 minutes and gradually increase. Do the new habit daily at the same time for automacity.
+
+> # Kwik start
+> Can you identify the habits you want to break? What is that one habit that’s holding you back
+from doing other important things in your day? Write it down, then identify the prompts that
+trigger you to perform that habit.
+
+
