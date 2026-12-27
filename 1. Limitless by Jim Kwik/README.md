@@ -130,4 +130,4 @@ pops into your head.
 from doing other important things in your day? Write it down, then identify the prompts that
 trigger you to perform that habit.
 
-
+18. Affirm before sleep
