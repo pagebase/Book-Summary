@@ -131,3 +131,4 @@ from doing other important things in your day? Write it down, then identify the 
 trigger you to perform that habit.
 
 18. Affirm before sleep
+19. Brush your Teeth with opposite hand and change hand after some days later.
