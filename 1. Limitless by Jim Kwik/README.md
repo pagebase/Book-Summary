@@ -136,3 +136,5 @@ trigger you to perform that habit.
     - Eliminate distraction
     - Have a clear goal
     - Challenge yourself... A little
+    - Stop multitasking
+    - Don't fear for failure
