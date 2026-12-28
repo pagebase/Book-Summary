@@ -139,3 +139,12 @@ trigger you to perform that habit.
     - Stop multitasking
     - Don't fear for failure
 21. Clean environment by removing physical clutter around your workplace.
+22. Calm your mind when it busy or overwhelmed:
+    - Breath: 4-7-8 technique
+        - Exhale completely through your mouth, making a whoosh sound.
+        - Close your mouth and inhale quietly through your nose to a mental
+count of 4.
+        - Hold your breath for a count of 7.
+        - Exhale completely through your mouth, making a whoosh sound to a
+count of 8.
+
