@@ -132,3 +132,7 @@ trigger you to perform that habit.
 
 18. Affirm before sleep
 19. Brush your Teeth with opposite hand and change hand after some days later.
+20. Employee **Flow** state:
+    - Eliminate distraction
+    - Have a clear goal
+    - Challenge yourself... A little
