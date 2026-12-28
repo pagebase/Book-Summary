@@ -147,4 +147,4 @@ count of 4.
         - Hold your breath for a count of 7.
         - Exhale completely through your mouth, making a whoosh sound to a
 count of 8.
-
+23. Schedule time for distraction. For example- I will worry about that at 4:15PM.
