@@ -138,3 +138,4 @@ trigger you to perform that habit.
     - Challenge yourself... A little
     - Stop multitasking
     - Don't fear for failure
+21. Clean environment by removing physical clutter around your workplace.
