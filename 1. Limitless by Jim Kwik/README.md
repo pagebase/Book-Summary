@@ -148,3 +148,10 @@ count of 4.
         - Exhale completely through your mouth, making a whoosh sound to a
 count of 8.
 23. Schedule time for distraction. For example- I will worry about that at 4:15PM.
+24. Employee Active recall in study:
+    - Review the material you are studying
+    - Then close the book, turn off the video or lecture, and write down or
+recite everything you remember from what you just reviewed
+    - Now, look at the material again.
+
+
